@@ -1,0 +1,17 @@
+rules:
+  - name: Brute Force Attack
+    description: Detect multiple failed logins from the same IP address
+    event_type: LOGIN_FAILED
+    threshold: 5
+    timeframe: 60
+    severity: HIGH
+    weight: 70
+    enabled: true
+
+  - name: Suspicious Request Spike
+    description: High number of requests from the same IP indicating possible scanning or DoS
+    threshold: 20
+    timeframe: 120
+    severity: MEDIUM
+    weight: 40
+    enabled: true

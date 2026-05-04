@@ -1,0 +1,14 @@
+
+=== LogSential SIEM Summary Report ===
+Total Events Processed: 32
+Total Alerts Generated: 3
+
+[!] Triggered Rules Summary:
+  - Brute Force Attack: 1 alerts generated
+  - Suspicious Request Spike: 1 alerts generated
+======================================
+
+Detailed Alerts:
+[ALERT][HIGH] Rule: Brute Force Attack | IP: 192.168.1.100 | Count: 5
+[ALERT][MEDIUM] Rule: Suspicious Request Spike | IP: 172.16.0.50 | Count: 20
+[ALERT][MEDIUM] Anomaly: Unusual login time (03:15:00) from 10.0.0.5
